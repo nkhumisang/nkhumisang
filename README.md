@@ -1,20 +1,23 @@
-Honestly, I'm only here because someone told me I need a better looking GitHub profile.. So here we are.
+Honestly, I'm only here because someone told me I need a better looking GitHub profile sooo...
 
-I'd rather let the work do the talking. I care about building things that mean something to the people who use them, like the health systems Ministry of Health inspectors in Botswana use every day. Most of what I build is under NDA, so you won't find it here. But some side projects are public, so check them out. I tried to document them as fully as I could.
+I care about building things that mean something to the people who use them, like the health systems Ministry of Health inspectors in Botswana use every day. Most of what I build is under NDA, so you won't find it here. But some side projects are public, so check them out. I tried to document them as fully as I could.
 
 ## Education:
 **BSc (Hons) Computer Systems Engineering** · University of Sunderland, at Botswana Accountancy College · 2024
 
 ### What I mostly use
 
-**TypeScript** with Next.js and React for the web. **Python** when there's data or models involved. **PostgreSQL** for almost anything that needs storing. And I prefer **Flutter** for mobile applications, I know it's a bit unorthodox, considering I build web apps with react but I genuinely couldn't care less man. I enjoy using it. 
+- **TypeScript** with Next.js and React for the web
+- **Python** when there's data or models involved
+- **PostgreSQL** for almost anything that needs storing
+- **Flutter** for mobile apps. I know it's a bit unorthodox, since I mostly work with React, but I couldn't care less man. I enjoy using it.
 
 ### What I'm exploring right now
 
 I like trying new things, so this list keeps changing.
 
 - **Three.js and WebGL**, to bring my art onto the web
-- **Local AI models**, trying to avoid that big API bill lol
+- **Local AI models**, trying to avoid them big API bills lol
 - **Game development**
 
 ### Where I've been
