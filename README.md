@@ -1,7 +1,5 @@
 Honestly, I'm only here because someone told me I need a better looking GitHub profile sooo...
 
-I care about building things that mean something to the people who use them. For example, QIMS a Health Inspectorate system for inspections and health facility assessments. Most of what I build is under NDA, so you won't find it here. But some side projects are public, so check them out. I tried to document them as fully as I could.
-
 ## Education:
 **BSc (Hons) Computer Systems Engineering** · University of Sunderland, at Botswana Accountancy College · 2024
 
