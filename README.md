@@ -1,16 +1,44 @@
-## Hi there 👋
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<!--
-**nkhumisang/nkhumisang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**[DIEP](https://github.com/nkhumisang/diep)**<br/>
+<sub>Document pipeline</sub>
 
-Here are some ideas to get you started:
+Turns messy PDFs into clean JSON.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</td>
+<td width="50%" valign="top">
+
+**QIMS**<br/>
+<sub>Ministry of Health, Botswana</sub>
+
+National health facility inspection system.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Botswana National Parks**<br/>
+<sub>Technical lead</sub>
+
+Government tourism system.
+
+</td>
+<td width="50%" valign="top">
+
+**Setswana speech**<br/>
+<sub>Deep learning</sub>
+
+Speech-to-text and translation.
+
+</td>
+</tr>
+</table>
+
+<p align="center"><sub>
+  <a href="https://www.linkedin.com/in/YOUR-HANDLE">LinkedIn</a> ·
+  <a href="https://YOUR-ART-LINK">Art</a> ·
+  <a href="mailto:thbrnkhm@gmail.com">Email</a>
+</sub></p>
