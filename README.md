@@ -28,8 +28,8 @@ I worked on QIMS, the national system for inspecting health facilities. I built 
 **Botswana National Parks** · Lead software engineer at SolidCare Services · 2025<br/>
 Led a government tourism system from the first requirements to approval, and presented it to the Permanent Secretary at the Office of the President.
 
-**Freelance** · 2024 to now<br/>
-Lowk I be building whatever man. If i've thought about it, i've probably built it. Are there finished projects? I mean... is the sky blue.? c'mon now... lol
-
 **Leverage Point** · Junior developer intern · 2024 to 2025<br/>
 Where I first learned to build on a real team.
+
+**Freelance** · 2024 to now<br/>
+Lowk I be building whatever man. If i've thought about it, i've probably built it. Are there finished projects? I mean... is the sky blue.? c'mon now... lol
